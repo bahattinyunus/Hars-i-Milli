@@ -95,3 +95,7 @@ Bu repo, Gökalp'i sadece bir tarih figürü olarak değil, bir **"Sistem Mimar�
 > *"Millet; dilce, dince, ahlakça ve güzel sanatlarca müşterek olan, yani aynı terbiyeyi almış fertlerden mürekkep bulunan bir cemiyettir."*
 
 **Hars-i-Milli: Köklerin Derinliği, Geleceğin İnşası.**
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
